@@ -117,6 +117,9 @@ def generate_feed():
         ET.SubElement(ad, "Category").text = "Предложение услуг"
         ET.SubElement(ad, "ServiceType").text = "Праздники, мероприятия"
 
+
+        ET.SubElement(ad, "ServiceSubtype").text = "Аниматоры, ведущие"
+
         geo_raw = safe_str(row["Настройка гео в Avito"])
         loc_name = safe_str(row["Локация (Район / Город)"])
         loc_type = safe_str(row["Тип локации"])
