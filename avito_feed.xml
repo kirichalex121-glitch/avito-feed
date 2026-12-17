@@ -2,9 +2,11 @@
 <Ads formatVersion="3" target="Avito.ru">
   <Ad>
     <Id>ded_moroz_2026_001</Id>
-    <DateBegin>2026-12-17T02:15:49+03:00</DateBegin>
+    <DateBegin>2026-12-17T19:57:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Раменки, м. Раменки, Мичуринский проспект</Address>
     <Title>Дед Мороз и Снегурочка на дом — Раменки</Title>
     <Description>&lt;p&gt;Приедем в Раменках поздравить вашего ребёнка с Новым годом — без агентств и посредников. Мы реальная пара и работаем лично: на праздник придут именно те Дед Мороз и Снегурочка, которых вы видите на фото.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Что ждёт ребёнка за 20–30 минут:&lt;/p&gt;&lt;p&gt;1. Сначала заходит Снегурочка (с опытом работы вожатой в детском лагере) — бережно знакомится с малышом, чтобы он не стеснялся.&lt;/p&gt;&lt;p&gt;2. Торжественный выход высокого, статного Деда Мороза с добрым бархатным голосом.&lt;/p&gt;&lt;p&gt;3. Подвижные игры, загадки и новогодний флешмоб по возрасту детей (реквизит и колонку с музыкой привозим с собой).&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки, стихи или песенки по желанию.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из волшебного мешка и семейная фотосессия.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем в ЖК бизнес-класса и кварталах у МГУ. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -13,18 +15,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_01_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_01_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_01_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_01_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_01_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_01_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_01_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_01_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_01_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_01_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_002</Id>
-    <DateBegin>2026-12-17T02:40:49+03:00</DateBegin>
+    <DateBegin>2026-12-17T20:22:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Хорошёво-Мнёвники, м. Октябрьское поле, Народное Ополчение</Address>
     <Title>Дед Мороз и Снегурочка на дом — Хорошёво-Мнёвники</Title>
     <Description>&lt;p&gt;Домашнее поздравление от Деда Мороза и Снегурочки в Хорошёво-Мнёвниках — приедем лично, без перекупов. Мы пара в жизни, поэтому работаем слаженно, трезво и с душой, а на пороге появятся именно артисты с фотографий.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Как проходит визит (программа 20–30 минут):&lt;/p&gt;&lt;p&gt;• Мягкое знакомство: первой появляется Снегурочка, располагает ребёнка к игре и снимает смущение.&lt;/p&gt;&lt;p&gt;• Сказочный выход Деда Мороза — в чистом расшитом костюме, с густой бородой и поставленным голосом.&lt;/p&gt;&lt;p&gt;• Интерактив с реквизитом (снежки, эстафеты, загадки) под праздничную музыку с нашей портативной колонки.&lt;/p&gt;&lt;p&gt;• Традиционный хоровод у ёлки и время для любимого стихотворения.&lt;/p&gt;&lt;p&gt;• Вручение приготовленного вами подарка из мешка и красивые фото на память.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем в Сердце Столицы, Острове и соседних ЖК. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -33,18 +37,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_02_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_02_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_02_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_02_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_02_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_02_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_02_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_02_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_02_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_02_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_003</Id>
-    <DateBegin>2026-12-17T03:05:49+03:00</DateBegin>
+    <DateBegin>2026-12-17T20:47:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Даниловский, м. Тульская, Автозаводская, ЗИЛ</Address>
     <Title>Дед Мороз и Снегурочка на дом — Даниловский</Title>
     <Description>&lt;p&gt;Закажите выезд Деда Мороза и Снегурочки на дом в Даниловском районе напрямую у артистов. Мы настоящая пара без посредников: привозим чистые костюмы, реквизит для игр и искренний праздник для детей.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Сценарий домашнего праздника (20–30 минут):&lt;/p&gt;&lt;p&gt;1. Появление Снегурочки: за плечами опыт работы вожатой, поэтому она быстро находит общий язык и с тихоней, и с непоседой.&lt;/p&gt;&lt;p&gt;2. Выход Деда Мороза — без спешки и зачитывания текста по бумажке.&lt;/p&gt;&lt;p&gt;3. Весёлые игры, танцевальный флешмоб и загадки с ярким реквизитом под новогодние мелодии.&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки и прослушивание стихов или песенок.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из мешка и совместные фотографии всей семьёй.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем в ЗИЛАРТе и кварталах у набережной. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -53,18 +59,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_03_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_03_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_03_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_03_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_03_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_03_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_03_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_03_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_03_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_03_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_004</Id>
-    <DateBegin>2026-12-17T03:30:49+03:00</DateBegin>
+    <DateBegin>2026-12-17T21:12:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Хамовники, м. Фрунзенская, Спортивная, Парк Культуры</Address>
     <Title>Дед Мороз и Снегурочка на дом — Хамовники</Title>
     <Description>&lt;p&gt;Праздничный визит Деда Мороза и Снегурочки в Хамовниках — работаем напрямую, приедем 100% мы с фото. Без заученных шаблонов: сначала мягко знакомимся с ребёнком, затем проводим игры, хоровод и вручаем подарок.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Что ждёт ребёнка за 20–30 минут:&lt;/p&gt;&lt;p&gt;1. Сначала заходит Снегурочка (с опытом работы вожатой в детском лагере) — бережно знакомится с малышом, чтобы он не стеснялся.&lt;/p&gt;&lt;p&gt;2. Торжественный выход высокого, статного Деда Мороза с добрым бархатным голосом.&lt;/p&gt;&lt;p&gt;3. Подвижные игры, загадки и новогодний флешмоб по возрасту детей (реквизит и колонку с музыкой привозим с собой).&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки, стихи или песенки по желанию.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из волшебного мешка и семейная фотосессия.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем в клубных домах и кварталах Хамовников. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -73,18 +81,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_04_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_04_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_04_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_04_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_04_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_04_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_04_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_04_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_04_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_04_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_005</Id>
-    <DateBegin>2026-12-17T03:55:49+03:00</DateBegin>
+    <DateBegin>2026-12-17T21:37:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Пресненский, м. Улица 1905 года, Шелепиха, Деловой центр</Address>
     <Title>Дед Мороз и Снегурочка на дом — Пресненский</Title>
     <Description>&lt;p&gt;Новогодняя сказка у вас дома в Пресненском районе: приедем лично вдвоём без агентств и случайных замен. Мы пара в реальной жизни, поэтому на празднике царит тёплая семейная атмосфера, живой юмор и внимание к каждому малышу.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Как проходит визит (программа 20–30 минут):&lt;/p&gt;&lt;p&gt;• Мягкое знакомство: первой появляется Снегурочка, располагает ребёнка к игре и снимает смущение.&lt;/p&gt;&lt;p&gt;• Сказочный выход Деда Мороза — в чистом расшитом костюме, с густой бородой и поставленным голосом.&lt;/p&gt;&lt;p&gt;• Интерактив с реквизитом (снежки, эстафеты, загадки) под праздничную музыку с нашей портативной колонки.&lt;/p&gt;&lt;p&gt;• Традиционный хоровод у ёлки и время для любимого стихотворения.&lt;/p&gt;&lt;p&gt;• Вручение приготовленного вами подарка из мешка и красивые фото на память.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем в Пресня Сити, RedSide и на Шелепихе. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -93,18 +103,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_05_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_05_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_05_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_05_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_05_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_05_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_05_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_05_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_05_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_05_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_006</Id>
-    <DateBegin>2026-12-17T04:20:49+03:00</DateBegin>
+    <DateBegin>2026-12-17T22:02:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Крылатское, м. Крылатское, Осенний бульвар</Address>
     <Title>Дед Мороз и Снегурочка на дом — Крылатское</Title>
     <Description>&lt;p&gt;Приедем в Крылатском поздравить вашего ребёнка с Новым годом — без агентств и посредников. Мы реальная пара и работаем лично: на праздник придут именно те Дед Мороз и Снегурочка, которых вы видите на фото.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Сценарий домашнего праздника (20–30 минут):&lt;/p&gt;&lt;p&gt;1. Появление Снегурочки: за плечами опыт работы вожатой, поэтому она быстро находит общий язык и с тихоней, и с непоседой.&lt;/p&gt;&lt;p&gt;2. Выход Деда Мороза — без спешки и зачитывания текста по бумажке.&lt;/p&gt;&lt;p&gt;3. Весёлые игры, танцевальный флешмоб и загадки с ярким реквизитом под новогодние мелодии.&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки и прослушивание стихов или песенок.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из мешка и совместные фотографии всей семьёй.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Крылатскому и у Рублёвского шоссе. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -113,18 +125,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_06_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_06_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_06_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_06_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_06_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_06_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_06_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_06_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_06_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_06_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_007</Id>
-    <DateBegin>2026-12-17T04:45:49+03:00</DateBegin>
+    <DateBegin>2026-12-17T22:27:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Строгино, м. Строгино, Таллинская, Строгинский бульвар</Address>
     <Title>Дед Мороз и Снегурочка на дом — Строгино</Title>
     <Description>&lt;p&gt;Домашнее поздравление от Деда Мороза и Снегурочки в Строгино — приедем лично, без перекупов. Мы пара в жизни, поэтому работаем слаженно, трезво и с душой, а на пороге появятся именно артисты с фотографий.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Что ждёт ребёнка за 20–30 минут:&lt;/p&gt;&lt;p&gt;1. Сначала заходит Снегурочка (с опытом работы вожатой в детском лагере) — бережно знакомится с малышом, чтобы он не стеснялся.&lt;/p&gt;&lt;p&gt;2. Торжественный выход высокого, статного Деда Мороза с добрым бархатным голосом.&lt;/p&gt;&lt;p&gt;3. Подвижные игры, загадки и новогодний флешмоб по возрасту детей (реквизит и колонку с музыкой привозим с собой).&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки, стихи или песенки по желанию.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из волшебного мешка и семейная фотосессия.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Строгино и у жилых кварталов у залива. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -133,18 +147,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_07_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_07_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_07_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_07_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_07_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_07_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_07_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_07_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_07_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_07_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_008</Id>
-    <DateBegin>2026-12-17T05:10:49+03:00</DateBegin>
+    <DateBegin>2026-12-17T22:52:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Марьино, м. Марьино, Братиславская, Люблинская</Address>
     <Title>Дед Мороз и Снегурочка на дом — Марьино</Title>
     <Description>&lt;p&gt;Закажите выезд Деда Мороза и Снегурочки на дом в Марьино напрямую у артистов. Мы настоящая пара без посредников: привозим чистые костюмы, реквизит для игр и искренний праздник для детей.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Как проходит визит (программа 20–30 минут):&lt;/p&gt;&lt;p&gt;• Мягкое знакомство: первой появляется Снегурочка, располагает ребёнка к игре и снимает смущение.&lt;/p&gt;&lt;p&gt;• Сказочный выход Деда Мороза — в чистом расшитом костюме, с густой бородой и поставленным голосом.&lt;/p&gt;&lt;p&gt;• Интерактив с реквизитом (снежки, эстафеты, загадки) под праздничную музыку с нашей портативной колонки.&lt;/p&gt;&lt;p&gt;• Традиционный хоровод у ёлки и время для любимого стихотворения.&lt;/p&gt;&lt;p&gt;• Вручение приготовленного вами подарка из мешка и красивые фото на память.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Марьино и у Братиславской. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -153,18 +169,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_08_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_08_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_08_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_08_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_08_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_08_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_08_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_08_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_08_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_08_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_009</Id>
-    <DateBegin>2026-12-17T05:35:49+03:00</DateBegin>
+    <DateBegin>2026-12-17T23:17:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Южное Бутово, м. Бунинская аллея, Улица Горчакова, Бульвар Адмирала Ушакова</Address>
     <Title>Дед Мороз и Снегурочка на дом — Южное Бутово</Title>
     <Description>&lt;p&gt;Праздничный визит Деда Мороза и Снегурочки в Южном Бутово — работаем напрямую, приедем 100% мы с фото. Без заученных шаблонов: сначала мягко знакомимся с ребёнком, затем проводим игры, хоровод и вручаем подарок.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Сценарий домашнего праздника (20–30 минут):&lt;/p&gt;&lt;p&gt;1. Появление Снегурочки: за плечами опыт работы вожатой, поэтому она быстро находит общий язык и с тихоней, и с непоседой.&lt;/p&gt;&lt;p&gt;2. Выход Деда Мороза — без спешки и зачитывания текста по бумажке.&lt;/p&gt;&lt;p&gt;3. Весёлые игры, танцевальный флешмоб и загадки с ярким реквизитом под новогодние мелодии.&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки и прослушивание стихов или песенок.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из мешка и совместные фотографии всей семьёй.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Южному Бутово и в малоэтажных ЖК. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -173,18 +191,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_09_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_09_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_09_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_09_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_09_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_09_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_09_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_09_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_09_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_09_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_010</Id>
-    <DateBegin>2026-12-17T06:00:49+03:00</DateBegin>
+    <DateBegin>2026-12-17T23:42:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Митино, м. Митино, Пятницкое шоссе, Волоколамская</Address>
     <Title>Дед Мороз и Снегурочка на дом — Митино</Title>
     <Description>&lt;p&gt;Новогодняя сказка у вас дома в Митино: приедем лично вдвоём без агентств и случайных замен. Мы пара в реальной жизни, поэтому на празднике царит тёплая семейная атмосфера, живой юмор и внимание к каждому малышу.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Что ждёт ребёнка за 20–30 минут:&lt;/p&gt;&lt;p&gt;1. Сначала заходит Снегурочка (с опытом работы вожатой в детском лагере) — бережно знакомится с малышом, чтобы он не стеснялся.&lt;/p&gt;&lt;p&gt;2. Торжественный выход высокого, статного Деда Мороза с добрым бархатным голосом.&lt;/p&gt;&lt;p&gt;3. Подвижные игры, загадки и новогодний флешмоб по возрасту детей (реквизит и колонку с музыкой привозим с собой).&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки, стихи или песенки по желанию.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из волшебного мешка и семейная фотосессия.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Митино и в ЖК вдоль Пятницкого шоссе. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -193,18 +213,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_10_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_10_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_10_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_10_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_10_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_10_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_10_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_10_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_10_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_10_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_011</Id>
-    <DateBegin>2026-12-17T06:25:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T00:07:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Некрасовка, м. Некрасовка, Люберецкие поля</Address>
     <Title>Дед Мороз и Снегурочка на дом — Некрасовка</Title>
     <Description>&lt;p&gt;Приедем в Некрасовке поздравить вашего ребёнка с Новым годом — без агентств и посредников. Мы реальная пара и работаем лично: на праздник придут именно те Дед Мороз и Снегурочка, которых вы видите на фото.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Как проходит визит (программа 20–30 минут):&lt;/p&gt;&lt;p&gt;• Мягкое знакомство: первой появляется Снегурочка, располагает ребёнка к игре и снимает смущение.&lt;/p&gt;&lt;p&gt;• Сказочный выход Деда Мороза — в чистом расшитом костюме, с густой бородой и поставленным голосом.&lt;/p&gt;&lt;p&gt;• Интерактив с реквизитом (снежки, эстафеты, загадки) под праздничную музыку с нашей портативной колонки.&lt;/p&gt;&lt;p&gt;• Традиционный хоровод у ёлки и время для любимого стихотворения.&lt;/p&gt;&lt;p&gt;• Вручение приготовленного вами подарка из мешка и красивые фото на память.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всей Некрасовке и новым кварталам. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -213,18 +235,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_11_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_11_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_11_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_11_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_11_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_11_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_11_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_11_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_11_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_11_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_012</Id>
-    <DateBegin>2026-12-17T06:50:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T00:32:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Солнцево, м. Солнцево, Говорово, Боровское шоссе</Address>
     <Title>Дед Мороз и Снегурочка на дом — Солнцево</Title>
     <Description>&lt;p&gt;Домашнее поздравление от Деда Мороза и Снегурочки в Солнцево — приедем лично, без перекупов. Мы пара в жизни, поэтому работаем слаженно, трезво и с душой, а на пороге появятся именно артисты с фотографий.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Сценарий домашнего праздника (20–30 минут):&lt;/p&gt;&lt;p&gt;1. Появление Снегурочки: за плечами опыт работы вожатой, поэтому она быстро находит общий язык и с тихоней, и с непоседой.&lt;/p&gt;&lt;p&gt;2. Выход Деда Мороза — без спешки и зачитывания текста по бумажке.&lt;/p&gt;&lt;p&gt;3. Весёлые игры, танцевальный флешмоб и загадки с ярким реквизитом под новогодние мелодии.&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки и прослушивание стихов или песенок.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из мешка и совместные фотографии всей семьёй.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Солнцево и в ЖК у Боровского шоссе. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -233,18 +257,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_12_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_12_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_12_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_12_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_12_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_12_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_12_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_12_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_12_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_12_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_013</Id>
-    <DateBegin>2026-12-17T07:15:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T00:57:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Ново-Переделкино, м. Новопеределкино, Рассказовка</Address>
     <Title>Дед Мороз и Снегурочка на дом — Ново-Переделкино</Title>
     <Description>&lt;p&gt;Закажите выезд Деда Мороза и Снегурочки на дом в Ново-Переделкино напрямую у артистов. Мы настоящая пара без посредников: привозим чистые костюмы, реквизит для игр и искренний праздник для детей.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Что ждёт ребёнка за 20–30 минут:&lt;/p&gt;&lt;p&gt;1. Сначала заходит Снегурочка (с опытом работы вожатой в детском лагере) — бережно знакомится с малышом, чтобы он не стеснялся.&lt;/p&gt;&lt;p&gt;2. Торжественный выход высокого, статного Деда Мороза с добрым бархатным голосом.&lt;/p&gt;&lt;p&gt;3. Подвижные игры, загадки и новогодний флешмоб по возрасту детей (реквизит и колонку с музыкой привозим с собой).&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки, стихи или песенки по желанию.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из волшебного мешка и семейная фотосессия.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Ново-Переделкино и у Рассказовки. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -253,18 +279,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_13_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_13_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_13_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_13_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_13_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_13_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_13_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_13_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_13_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_13_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_014</Id>
-    <DateBegin>2026-12-17T07:40:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T01:22:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Отрадное, м. Отрадное, Владыкино, Алтуфьевское шоссе</Address>
     <Title>Дед Мороз и Снегурочка на дом — Отрадное</Title>
     <Description>&lt;p&gt;Праздничный визит Деда Мороза и Снегурочки в Отрадном — работаем напрямую, приедем 100% мы с фото. Без заученных шаблонов: сначала мягко знакомимся с ребёнком, затем проводим игры, хоровод и вручаем подарок.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Как проходит визит (программа 20–30 минут):&lt;/p&gt;&lt;p&gt;• Мягкое знакомство: первой появляется Снегурочка, располагает ребёнка к игре и снимает смущение.&lt;/p&gt;&lt;p&gt;• Сказочный выход Деда Мороза — в чистом расшитом костюме, с густой бородой и поставленным голосом.&lt;/p&gt;&lt;p&gt;• Интерактив с реквизитом (снежки, эстафеты, загадки) под праздничную музыку с нашей портативной колонки.&lt;/p&gt;&lt;p&gt;• Традиционный хоровод у ёлки и время для любимого стихотворения.&lt;/p&gt;&lt;p&gt;• Вручение приготовленного вами подарка из мешка и красивые фото на память.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Отрадному и соседним кварталам. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -273,18 +301,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_14_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_14_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_14_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_14_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_14_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_14_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_14_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_14_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_14_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_14_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_015</Id>
-    <DateBegin>2026-12-17T08:05:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T01:47:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Бибирево, м. Бибирево, Алтуфьево</Address>
     <Title>Дед Мороз и Снегурочка на дом — Бибирево</Title>
     <Description>&lt;p&gt;Новогодняя сказка у вас дома в Бибирево: приедем лично вдвоём без агентств и случайных замен. Мы пара в реальной жизни, поэтому на празднике царит тёплая семейная атмосфера, живой юмор и внимание к каждому малышу.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Сценарий домашнего праздника (20–30 минут):&lt;/p&gt;&lt;p&gt;1. Появление Снегурочки: за плечами опыт работы вожатой, поэтому она быстро находит общий язык и с тихоней, и с непоседой.&lt;/p&gt;&lt;p&gt;2. Выход Деда Мороза — без спешки и зачитывания текста по бумажке.&lt;/p&gt;&lt;p&gt;3. Весёлые игры, танцевальный флешмоб и загадки с ярким реквизитом под новогодние мелодии.&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки и прослушивание стихов или песенок.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из мешка и совместные фотографии всей семьёй.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Бибирево и у Алтуфьево. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -293,18 +323,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_15_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_15_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_15_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_15_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_15_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_15_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_15_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_15_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_15_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_15_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_016</Id>
-    <DateBegin>2026-12-17T08:30:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T02:12:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Выхино-Жулебино, м. Жулебино, Лермонтовский проспект, Выхино</Address>
     <Title>Дед Мороз и Снегурочка на дом — Выхино-Жулебино</Title>
     <Description>&lt;p&gt;Приедем в Выхино-Жулебино поздравить вашего ребёнка с Новым годом — без агентств и посредников. Мы реальная пара и работаем лично: на праздник придут именно те Дед Мороз и Снегурочка, которых вы видите на фото.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Что ждёт ребёнка за 20–30 минут:&lt;/p&gt;&lt;p&gt;1. Сначала заходит Снегурочка (с опытом работы вожатой в детском лагере) — бережно знакомится с малышом, чтобы он не стеснялся.&lt;/p&gt;&lt;p&gt;2. Торжественный выход высокого, статного Деда Мороза с добрым бархатным голосом.&lt;/p&gt;&lt;p&gt;3. Подвижные игры, загадки и новогодний флешмоб по возрасту детей (реквизит и колонку с музыкой привозим с собой).&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки, стихи или песенки по желанию.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из волшебного мешка и семейная фотосессия.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Жулебино и Выхино. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -313,18 +345,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_16_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_16_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_16_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_16_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_16_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_16_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_16_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_16_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_16_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_16_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_017</Id>
-    <DateBegin>2026-12-17T08:55:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T02:37:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Люблино, м. Люблино, Волжская, Люблинский парк</Address>
     <Title>Дед Мороз и Снегурочка на дом — Люблино</Title>
     <Description>&lt;p&gt;Домашнее поздравление от Деда Мороза и Снегурочки в Люблино — приедем лично, без перекупов. Мы пара в жизни, поэтому работаем слаженно, трезво и с душой, а на пороге появятся именно артисты с фотографий.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Как проходит визит (программа 20–30 минут):&lt;/p&gt;&lt;p&gt;• Мягкое знакомство: первой появляется Снегурочка, располагает ребёнка к игре и снимает смущение.&lt;/p&gt;&lt;p&gt;• Сказочный выход Деда Мороза — в чистом расшитом костюме, с густой бородой и поставленным голосом.&lt;/p&gt;&lt;p&gt;• Интерактив с реквизитом (снежки, эстафеты, загадки) под праздничную музыку с нашей портативной колонки.&lt;/p&gt;&lt;p&gt;• Традиционный хоровод у ёлки и время для любимого стихотворения.&lt;/p&gt;&lt;p&gt;• Вручение приготовленного вами подарка из мешка и красивые фото на память.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем в Люблинском парке и по всему району Люблино. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -333,18 +367,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_17_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_17_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_17_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_17_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_17_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_17_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_17_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_17_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_17_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_17_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_018</Id>
-    <DateBegin>2026-12-17T09:20:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T03:02:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Чертаново Южное, м. Улица Академика Янгеля, Аннино, Пражская</Address>
     <Title>Дед Мороз и Снегурочка на дом — Чертаново Южное</Title>
     <Description>&lt;p&gt;Закажите выезд Деда Мороза и Снегурочки на дом в Чертаново Южном напрямую у артистов. Мы настоящая пара без посредников: привозим чистые костюмы, реквизит для игр и искренний праздник для детей.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Сценарий домашнего праздника (20–30 минут):&lt;/p&gt;&lt;p&gt;1. Появление Снегурочки: за плечами опыт работы вожатой, поэтому она быстро находит общий язык и с тихоней, и с непоседой.&lt;/p&gt;&lt;p&gt;2. Выход Деда Мороза — без спешки и зачитывания текста по бумажке.&lt;/p&gt;&lt;p&gt;3. Весёлые игры, танцевальный флешмоб и загадки с ярким реквизитом под новогодние мелодии.&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки и прослушивание стихов или песенок.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из мешка и совместные фотографии всей семьёй.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Чертаново Южному и у Варшавского шоссе. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -353,18 +389,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_18_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_18_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_18_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_18_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_18_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_18_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_18_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_18_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_18_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_18_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_019</Id>
-    <DateBegin>2026-12-17T09:45:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T03:27:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Тёплый Стан, м. Тёплый Стан, Тропарёво</Address>
     <Title>Дед Мороз и Снегурочка на дом — Тёплый Стан</Title>
     <Description>&lt;p&gt;Праздничный визит Деда Мороза и Снегурочки в Тёплом Стане — работаем напрямую, приедем 100% мы с фото. Без заученных шаблонов: сначала мягко знакомимся с ребёнком, затем проводим игры, хоровод и вручаем подарок.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Что ждёт ребёнка за 20–30 минут:&lt;/p&gt;&lt;p&gt;1. Сначала заходит Снегурочка (с опытом работы вожатой в детском лагере) — бережно знакомится с малышом, чтобы он не стеснялся.&lt;/p&gt;&lt;p&gt;2. Торжественный выход высокого, статного Деда Мороза с добрым бархатным голосом.&lt;/p&gt;&lt;p&gt;3. Подвижные игры, загадки и новогодний флешмоб по возрасту детей (реквизит и колонку с музыкой привозим с собой).&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки, стихи или песенки по желанию.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из волшебного мешка и семейная фотосессия.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Тёплому Стану и у Ленинского проспекта. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -373,18 +411,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_19_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_19_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_19_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_19_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_19_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_19_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_19_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_19_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_19_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_19_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_020</Id>
-    <DateBegin>2026-12-17T10:10:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T03:52:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Коньково, м. Коньково, Беляево</Address>
     <Title>Дед Мороз и Снегурочка на дом — Коньково</Title>
     <Description>&lt;p&gt;Новогодняя сказка у вас дома в Коньково: приедем лично вдвоём без агентств и случайных замен. Мы пара в реальной жизни, поэтому на празднике царит тёплая семейная атмосфера, живой юмор и внимание к каждому малышу.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Как проходит визит (программа 20–30 минут):&lt;/p&gt;&lt;p&gt;• Мягкое знакомство: первой появляется Снегурочка, располагает ребёнка к игре и снимает смущение.&lt;/p&gt;&lt;p&gt;• Сказочный выход Деда Мороза — в чистом расшитом костюме, с густой бородой и поставленным голосом.&lt;/p&gt;&lt;p&gt;• Интерактив с реквизитом (снежки, эстафеты, загадки) под праздничную музыку с нашей портативной колонки.&lt;/p&gt;&lt;p&gt;• Традиционный хоровод у ёлки и время для любимого стихотворения.&lt;/p&gt;&lt;p&gt;• Вручение приготовленного вами подарка из мешка и красивые фото на память.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Коньково и у метро Беляево. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -393,18 +433,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_20_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_20_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_20_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_20_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_20_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_20_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_20_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_20_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_20_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_20_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_021</Id>
-    <DateBegin>2026-12-17T10:35:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T04:17:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Хорошёвский, м. ЦСКА, Полежаевская, Ходынское поле</Address>
     <Title>Дед Мороз и Снегурочка на дом — Хорошёвский</Title>
     <Description>&lt;p&gt;Приедем в Хорошёвском районе поздравить вашего ребёнка с Новым годом — без агентств и посредников. Мы реальная пара и работаем лично: на праздник придут именно те Дед Мороз и Снегурочка, которых вы видите на фото.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Сценарий домашнего праздника (20–30 минут):&lt;/p&gt;&lt;p&gt;1. Появление Снегурочки: за плечами опыт работы вожатой, поэтому она быстро находит общий язык и с тихоней, и с непоседой.&lt;/p&gt;&lt;p&gt;2. Выход Деда Мороза — без спешки и зачитывания текста по бумажке.&lt;/p&gt;&lt;p&gt;3. Весёлые игры, танцевальный флешмоб и загадки с ярким реквизитом под новогодние мелодии.&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки и прослушивание стихов или песенок.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из мешка и совместные фотографии всей семьёй.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем на Ходынском поле и по всему Хорошёвскому району. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -413,18 +455,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_21_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_21_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_21_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_21_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_21_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_21_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_21_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_21_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_21_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_21_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_022</Id>
-    <DateBegin>2026-12-17T11:00:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T04:42:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Головинский, м. Водный стадион, Речной вокзал</Address>
     <Title>Дед Мороз и Снегурочка на дом — Головинский</Title>
     <Description>&lt;p&gt;Домашнее поздравление от Деда Мороза и Снегурочки в Головинском районе — приедем лично, без перекупов. Мы пара в жизни, поэтому работаем слаженно, трезво и с душой, а на пороге появятся именно артисты с фотографий.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Что ждёт ребёнка за 20–30 минут:&lt;/p&gt;&lt;p&gt;1. Сначала заходит Снегурочка (с опытом работы вожатой в детском лагере) — бережно знакомится с малышом, чтобы он не стеснялся.&lt;/p&gt;&lt;p&gt;2. Торжественный выход высокого, статного Деда Мороза с добрым бархатным голосом.&lt;/p&gt;&lt;p&gt;3. Подвижные игры, загадки и новогодний флешмоб по возрасту детей (реквизит и колонку с музыкой привозим с собой).&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки, стихи или песенки по желанию.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из волшебного мешка и семейная фотосессия.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем в новых ЖК у Водного стадиона и в Головинском районе. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -433,18 +477,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_22_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_22_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_22_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_22_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_22_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_22_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_22_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_22_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_22_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_22_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_023</Id>
-    <DateBegin>2026-12-17T11:25:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T05:07:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Академический, м. Академическая, Профсоюзная</Address>
     <Title>Дед Мороз и Снегурочка на дом — Академический</Title>
     <Description>&lt;p&gt;Закажите выезд Деда Мороза и Снегурочки на дом в Академическом районе напрямую у артистов. Мы настоящая пара без посредников: привозим чистые костюмы, реквизит для игр и искренний праздник для детей.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Как проходит визит (программа 20–30 минут):&lt;/p&gt;&lt;p&gt;• Мягкое знакомство: первой появляется Снегурочка, располагает ребёнка к игре и снимает смущение.&lt;/p&gt;&lt;p&gt;• Сказочный выход Деда Мороза — в чистом расшитом костюме, с густой бородой и поставленным голосом.&lt;/p&gt;&lt;p&gt;• Интерактив с реквизитом (снежки, эстафеты, загадки) под праздничную музыку с нашей портативной колонки.&lt;/p&gt;&lt;p&gt;• Традиционный хоровод у ёлки и время для любимого стихотворения.&lt;/p&gt;&lt;p&gt;• Вручение приготовленного вами подарка из мешка и красивые фото на память.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Академическому району. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -453,18 +499,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_23_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_23_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_23_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_23_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_23_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_23_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_23_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_23_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_23_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_23_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_024</Id>
-    <DateBegin>2026-12-17T11:50:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T05:32:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Куркино, Новокуркинское шоссе, Воротынская</Address>
     <Title>Дед Мороз и Снегурочка на дом — Куркино</Title>
     <Description>&lt;p&gt;Праздничный визит Деда Мороза и Снегурочки в Куркино — работаем напрямую, приедем 100% мы с фото. Без заученных шаблонов: сначала мягко знакомимся с ребёнком, затем проводим игры, хоровод и вручаем подарок.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Сценарий домашнего праздника (20–30 минут):&lt;/p&gt;&lt;p&gt;1. Появление Снегурочки: за плечами опыт работы вожатой, поэтому она быстро находит общий язык и с тихоней, и с непоседой.&lt;/p&gt;&lt;p&gt;2. Выход Деда Мороза — без спешки и зачитывания текста по бумажке.&lt;/p&gt;&lt;p&gt;3. Весёлые игры, танцевальный флешмоб и загадки с ярким реквизитом под новогодние мелодии.&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки и прослушивание стихов или песенок.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из мешка и совместные фотографии всей семьёй.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Куркино и в таунхаусах района. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -473,18 +521,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_24_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_24_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_24_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_24_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_24_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_24_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_24_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_24_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_24_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_24_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_025</Id>
-    <DateBegin>2026-12-17T12:15:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T05:57:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Москва, р-н Покровское-Стрешнево, м. Тушинская, Спартак</Address>
     <Title>Дед Мороз и Снегурочка — Покровское-Стрешнево</Title>
     <Description>&lt;p&gt;Новогодняя сказка у вас дома в Покровском-Стрешнево: приедем лично вдвоём без агентств и случайных замен. Мы пара в реальной жизни, поэтому на празднике царит тёплая семейная атмосфера, живой юмор и внимание к каждому малышу.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Что ждёт ребёнка за 20–30 минут:&lt;/p&gt;&lt;p&gt;1. Сначала заходит Снегурочка (с опытом работы вожатой в детском лагере) — бережно знакомится с малышом, чтобы он не стеснялся.&lt;/p&gt;&lt;p&gt;2. Торжественный выход высокого, статного Деда Мороза с добрым бархатным голосом.&lt;/p&gt;&lt;p&gt;3. Подвижные игры, загадки и новогодний флешмоб по возрасту детей (реквизит и колонку с музыкой привозим с собой).&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки, стихи или песенки по желанию.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из волшебного мешка и семейная фотосессия.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем в ЖК Тушино 2018, Алия и по всему району. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -493,18 +543,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_25_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_25_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_25_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_25_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_25_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_25_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_25_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_25_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_25_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_25_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_026</Id>
-    <DateBegin>2026-12-17T12:40:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T06:22:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Красногорск</Address>
     <Title>Дед Мороз и Снегурочка на дом — Красногорск</Title>
     <Description>&lt;p&gt;Приедем в Красногорске поздравить вашего ребёнка с Новым годом — без агентств и посредников. Мы реальная пара и работаем лично: на праздник придут именно те Дед Мороз и Снегурочка, которых вы видите на фото.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Как проходит визит (программа 20–30 минут):&lt;/p&gt;&lt;p&gt;• Мягкое знакомство: первой появляется Снегурочка, располагает ребёнка к игре и снимает смущение.&lt;/p&gt;&lt;p&gt;• Сказочный выход Деда Мороза — в чистом расшитом костюме, с густой бородой и поставленным голосом.&lt;/p&gt;&lt;p&gt;• Интерактив с реквизитом (снежки, эстафеты, загадки) под праздничную музыку с нашей портативной колонки.&lt;/p&gt;&lt;p&gt;• Традиционный хоровод у ёлки и время для любимого стихотворения.&lt;/p&gt;&lt;p&gt;• Вручение приготовленного вами подарка из мешка и красивые фото на память.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем в Павшинской Пойме, Изумрудных холмах и по всему Красногорску. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -513,18 +565,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_26_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_26_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_26_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_26_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_26_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_26_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_26_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_26_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_26_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_26_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_027</Id>
-    <DateBegin>2026-12-17T13:05:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T06:47:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Химки</Address>
     <Title>Дед Мороз и Снегурочка на дом — Химки</Title>
     <Description>&lt;p&gt;Домашнее поздравление от Деда Мороза и Снегурочки в Химках — приедем лично, без перекупов. Мы пара в жизни, поэтому работаем слаженно, трезво и с душой, а на пороге появятся именно артисты с фотографий.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Сценарий домашнего праздника (20–30 минут):&lt;/p&gt;&lt;p&gt;1. Появление Снегурочки: за плечами опыт работы вожатой, поэтому она быстро находит общий язык и с тихоней, и с непоседой.&lt;/p&gt;&lt;p&gt;2. Выход Деда Мороза — без спешки и зачитывания текста по бумажке.&lt;/p&gt;&lt;p&gt;3. Весёлые игры, танцевальный флешмоб и загадки с ярким реквизитом под новогодние мелодии.&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки и прослушивание стихов или песенок.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из мешка и совместные фотографии всей семьёй.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем в Новых Химках, Левобережном и по всему городу. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -533,18 +587,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_27_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_27_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_27_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_27_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_27_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_27_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_27_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_27_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_27_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_27_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_028</Id>
-    <DateBegin>2026-12-17T13:30:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T07:12:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Мытищи</Address>
     <Title>Дед Мороз и Снегурочка на дом — Мытищи</Title>
     <Description>&lt;p&gt;Закажите выезд Деда Мороза и Снегурочки на дом в Мытищах напрямую у артистов. Мы настоящая пара без посредников: привозим чистые костюмы, реквизит для игр и искренний праздник для детей.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Что ждёт ребёнка за 20–30 минут:&lt;/p&gt;&lt;p&gt;1. Сначала заходит Снегурочка (с опытом работы вожатой в детском лагере) — бережно знакомится с малышом, чтобы он не стеснялся.&lt;/p&gt;&lt;p&gt;2. Торжественный выход высокого, статного Деда Мороза с добрым бархатным голосом.&lt;/p&gt;&lt;p&gt;3. Подвижные игры, загадки и новогодний флешмоб по возрасту детей (реквизит и колонку с музыкой привозим с собой).&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки, стихи или песенки по желанию.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из волшебного мешка и семейная фотосессия.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всем Мытищам и ближайшим ЖК. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -553,18 +609,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_28_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_28_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_28_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_28_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_28_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_28_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_28_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_28_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_28_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_28_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_029</Id>
-    <DateBegin>2026-12-17T13:55:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T07:37:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Одинцово</Address>
     <Title>Дед Мороз и Снегурочка на дом — Одинцово</Title>
     <Description>&lt;p&gt;Праздничный визит Деда Мороза и Снегурочки в Одинцово — работаем напрямую, приедем 100% мы с фото. Без заученных шаблонов: сначала мягко знакомимся с ребёнком, затем проводим игры, хоровод и вручаем подарок.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Как проходит визит (программа 20–30 минут):&lt;/p&gt;&lt;p&gt;• Мягкое знакомство: первой появляется Снегурочка, располагает ребёнка к игре и снимает смущение.&lt;/p&gt;&lt;p&gt;• Сказочный выход Деда Мороза — в чистом расшитом костюме, с густой бородой и поставленным голосом.&lt;/p&gt;&lt;p&gt;• Интерактив с реквизитом (снежки, эстафеты, загадки) под праздничную музыку с нашей портативной колонки.&lt;/p&gt;&lt;p&gt;• Традиционный хоровод у ёлки и время для любимого стихотворения.&lt;/p&gt;&lt;p&gt;• Вручение приготовленного вами подарка из мешка и красивые фото на память.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем в Трёхгорке, центре Одинцово и соседних посёлках. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -573,18 +631,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_29_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_29_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_29_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_29_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_29_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_29_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_29_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_29_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_29_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_29_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_030</Id>
-    <DateBegin>2026-12-17T14:20:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T08:02:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Балашиха</Address>
     <Title>Дед Мороз и Снегурочка на дом — Балашиха</Title>
     <Description>&lt;p&gt;Новогодняя сказка у вас дома в Балашихе: приедем лично вдвоём без агентств и случайных замен. Мы пара в реальной жизни, поэтому на празднике царит тёплая семейная атмосфера, живой юмор и внимание к каждому малышу.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Сценарий домашнего праздника (20–30 минут):&lt;/p&gt;&lt;p&gt;1. Появление Снегурочки: за плечами опыт работы вожатой, поэтому она быстро находит общий язык и с тихоней, и с непоседой.&lt;/p&gt;&lt;p&gt;2. Выход Деда Мороза — без спешки и зачитывания текста по бумажке.&lt;/p&gt;&lt;p&gt;3. Весёлые игры, танцевальный флешмоб и загадки с ярким реквизитом под новогодние мелодии.&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки и прослушивание стихов или песенок.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из мешка и совместные фотографии всей семьёй.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всей Балашихе и микрорайону Железнодорожный. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -593,18 +653,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_30_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_30_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_30_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_30_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_30_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_30_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_30_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_30_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_30_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_30_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_031</Id>
-    <DateBegin>2026-12-17T14:45:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T08:27:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Люберцы</Address>
     <Title>Дед Мороз и Снегурочка на дом — Люберцы</Title>
     <Description>&lt;p&gt;Приедем в Люберцах поздравить вашего ребёнка с Новым годом — без агентств и посредников. Мы реальная пара и работаем лично: на праздник придут именно те Дед Мороз и Снегурочка, которых вы видите на фото.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Что ждёт ребёнка за 20–30 минут:&lt;/p&gt;&lt;p&gt;1. Сначала заходит Снегурочка (с опытом работы вожатой в детском лагере) — бережно знакомится с малышом, чтобы он не стеснялся.&lt;/p&gt;&lt;p&gt;2. Торжественный выход высокого, статного Деда Мороза с добрым бархатным голосом.&lt;/p&gt;&lt;p&gt;3. Подвижные игры, загадки и новогодний флешмоб по возрасту детей (реквизит и колонку с музыкой привозим с собой).&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки, стихи или песенки по желанию.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из волшебного мешка и семейная фотосессия.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем в Красной Горке, ЖК Самолёт и по всем Люберцам. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -613,18 +675,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_31_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_31_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_31_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_31_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_31_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_31_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_31_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_31_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_31_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_31_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_032</Id>
-    <DateBegin>2026-12-17T15:10:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T08:52:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Реутов</Address>
     <Title>Дед Мороз и Снегурочка на дом — Реутов</Title>
     <Description>&lt;p&gt;Домашнее поздравление от Деда Мороза и Снегурочки в Реутове — приедем лично, без перекупов. Мы пара в жизни, поэтому работаем слаженно, трезво и с душой, а на пороге появятся именно артисты с фотографий.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Как проходит визит (программа 20–30 минут):&lt;/p&gt;&lt;p&gt;• Мягкое знакомство: первой появляется Снегурочка, располагает ребёнка к игре и снимает смущение.&lt;/p&gt;&lt;p&gt;• Сказочный выход Деда Мороза — в чистом расшитом костюме, с густой бородой и поставленным голосом.&lt;/p&gt;&lt;p&gt;• Интерактив с реквизитом (снежки, эстафеты, загадки) под праздничную музыку с нашей портативной колонки.&lt;/p&gt;&lt;p&gt;• Традиционный хоровод у ёлки и время для любимого стихотворения.&lt;/p&gt;&lt;p&gt;• Вручение приготовленного вами подарка из мешка и красивые фото на память.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Реутову — северной и южной части. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -633,18 +697,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_32_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_32_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_32_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_32_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_32_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_32_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_32_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_32_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_32_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_32_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_033</Id>
-    <DateBegin>2026-12-17T15:35:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T09:17:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Королёв</Address>
     <Title>Дед Мороз и Снегурочка на дом — Королёв</Title>
     <Description>&lt;p&gt;Закажите выезд Деда Мороза и Снегурочки на дом в Королёве напрямую у артистов. Мы настоящая пара без посредников: привозим чистые костюмы, реквизит для игр и искренний праздник для детей.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Сценарий домашнего праздника (20–30 минут):&lt;/p&gt;&lt;p&gt;1. Появление Снегурочки: за плечами опыт работы вожатой, поэтому она быстро находит общий язык и с тихоней, и с непоседой.&lt;/p&gt;&lt;p&gt;2. Выход Деда Мороза — без спешки и зачитывания текста по бумажке.&lt;/p&gt;&lt;p&gt;3. Весёлые игры, танцевальный флешмоб и загадки с ярким реквизитом под новогодние мелодии.&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки и прослушивание стихов или песенок.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из мешка и совместные фотографии всей семьёй.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Королёву и микрорайону Болшево. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -653,18 +719,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_33_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_33_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_33_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_33_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_33_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_33_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_33_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_33_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_33_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_33_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_034</Id>
-    <DateBegin>2026-12-17T16:00:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T09:42:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Видное</Address>
     <Title>Дед Мороз и Снегурочка на дом — Видное</Title>
     <Description>&lt;p&gt;Праздничный визит Деда Мороза и Снегурочки в Видном — работаем напрямую, приедем 100% мы с фото. Без заученных шаблонов: сначала мягко знакомимся с ребёнком, затем проводим игры, хоровод и вручаем подарок.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Что ждёт ребёнка за 20–30 минут:&lt;/p&gt;&lt;p&gt;1. Сначала заходит Снегурочка (с опытом работы вожатой в детском лагере) — бережно знакомится с малышом, чтобы он не стеснялся.&lt;/p&gt;&lt;p&gt;2. Торжественный выход высокого, статного Деда Мороза с добрым бархатным голосом.&lt;/p&gt;&lt;p&gt;3. Подвижные игры, загадки и новогодний флешмоб по возрасту детей (реквизит и колонку с музыкой привозим с собой).&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки, стихи или песенки по желанию.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из волшебного мешка и семейная фотосессия.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем в Пригороде Лесное, Завидном и по всему Видному. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -673,18 +741,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_34_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_34_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_34_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_34_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_34_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_34_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_34_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_34_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_34_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_34_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_035</Id>
-    <DateBegin>2026-12-17T16:25:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T10:07:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Долгопрудный</Address>
     <Title>Дед Мороз и Снегурочка на дом — Долгопрудный</Title>
     <Description>&lt;p&gt;Новогодняя сказка у вас дома в Долгопрудном: приедем лично вдвоём без агентств и случайных замен. Мы пара в реальной жизни, поэтому на празднике царит тёплая семейная атмосфера, живой юмор и внимание к каждому малышу.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Как проходит визит (программа 20–30 минут):&lt;/p&gt;&lt;p&gt;• Мягкое знакомство: первой появляется Снегурочка, располагает ребёнка к игре и снимает смущение.&lt;/p&gt;&lt;p&gt;• Сказочный выход Деда Мороза — в чистом расшитом костюме, с густой бородой и поставленным голосом.&lt;/p&gt;&lt;p&gt;• Интерактив с реквизитом (снежки, эстафеты, загадки) под праздничную музыку с нашей портативной колонки.&lt;/p&gt;&lt;p&gt;• Традиционный хоровод у ёлки и время для любимого стихотворения.&lt;/p&gt;&lt;p&gt;• Вручение приготовленного вами подарка из мешка и красивые фото на память.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Долгопрудному и в Новых Водниках. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -693,18 +763,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_35_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_35_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_35_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_35_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_35_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_35_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_35_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_35_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_35_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_35_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_036</Id>
-    <DateBegin>2026-12-17T16:50:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T10:32:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Котельники</Address>
     <Title>Дед Мороз и Снегурочка на дом — Котельники</Title>
     <Description>&lt;p&gt;Приедем в Котельниках поздравить вашего ребёнка с Новым годом — без агентств и посредников. Мы реальная пара и работаем лично: на праздник придут именно те Дед Мороз и Снегурочка, которых вы видите на фото.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Сценарий домашнего праздника (20–30 минут):&lt;/p&gt;&lt;p&gt;1. Появление Снегурочки: за плечами опыт работы вожатой, поэтому она быстро находит общий язык и с тихоней, и с непоседой.&lt;/p&gt;&lt;p&gt;2. Выход Деда Мороза — без спешки и зачитывания текста по бумажке.&lt;/p&gt;&lt;p&gt;3. Весёлые игры, танцевальный флешмоб и загадки с ярким реквизитом под новогодние мелодии.&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки и прослушивание стихов или песенок.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из мешка и совместные фотографии всей семьёй.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всем Котельникам и у Белой Дачи. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -713,18 +785,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_36_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_36_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_36_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_36_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_36_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_36_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_36_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_36_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_36_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_36_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_037</Id>
-    <DateBegin>2026-12-17T17:15:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T10:57:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Дзержинский</Address>
     <Title>Дед Мороз и Снегурочка на дом — Дзержинский</Title>
     <Description>&lt;p&gt;Домашнее поздравление от Деда Мороза и Снегурочки в Дзержинском — приедем лично, без перекупов. Мы пара в жизни, поэтому работаем слаженно, трезво и с душой, а на пороге появятся именно артисты с фотографий.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Что ждёт ребёнка за 20–30 минут:&lt;/p&gt;&lt;p&gt;1. Сначала заходит Снегурочка (с опытом работы вожатой в детском лагере) — бережно знакомится с малышом, чтобы он не стеснялся.&lt;/p&gt;&lt;p&gt;2. Торжественный выход высокого, статного Деда Мороза с добрым бархатным голосом.&lt;/p&gt;&lt;p&gt;3. Подвижные игры, загадки и новогодний флешмоб по возрасту детей (реквизит и колонку с музыкой привозим с собой).&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки, стихи или песенки по желанию.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из волшебного мешка и семейная фотосессия.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Дзержинскому. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -733,18 +807,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_37_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_37_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_37_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_37_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_37_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_37_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_37_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_37_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_37_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_37_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_038</Id>
-    <DateBegin>2026-12-17T17:40:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T11:22:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Подольск</Address>
     <Title>Дед Мороз и Снегурочка на дом — Подольск</Title>
     <Description>&lt;p&gt;Закажите выезд Деда Мороза и Снегурочки на дом в Подольске напрямую у артистов. Мы настоящая пара без посредников: привозим чистые костюмы, реквизит для игр и искренний праздник для детей.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Как проходит визит (программа 20–30 минут):&lt;/p&gt;&lt;p&gt;• Мягкое знакомство: первой появляется Снегурочка, располагает ребёнка к игре и снимает смущение.&lt;/p&gt;&lt;p&gt;• Сказочный выход Деда Мороза — в чистом расшитом костюме, с густой бородой и поставленным голосом.&lt;/p&gt;&lt;p&gt;• Интерактив с реквизитом (снежки, эстафеты, загадки) под праздничную музыку с нашей портативной колонки.&lt;/p&gt;&lt;p&gt;• Традиционный хоровод у ёлки и время для любимого стихотворения.&lt;/p&gt;&lt;p&gt;• Вручение приготовленного вами подарка из мешка и красивые фото на память.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем в Кузнечиках, центре Подольска и Климовске. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -753,18 +829,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_38_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_38_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_38_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_38_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_38_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_38_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_38_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_38_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_38_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_38_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_039</Id>
-    <DateBegin>2026-12-17T18:05:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T11:47:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Пушкино</Address>
     <Title>Дед Мороз и Снегурочка на дом — Пушкино</Title>
     <Description>&lt;p&gt;Праздничный визит Деда Мороза и Снегурочки в Пушкино — работаем напрямую, приедем 100% мы с фото. Без заученных шаблонов: сначала мягко знакомимся с ребёнком, затем проводим игры, хоровод и вручаем подарок.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Сценарий домашнего праздника (20–30 минут):&lt;/p&gt;&lt;p&gt;1. Появление Снегурочки: за плечами опыт работы вожатой, поэтому она быстро находит общий язык и с тихоней, и с непоседой.&lt;/p&gt;&lt;p&gt;2. Выход Деда Мороза — без спешки и зачитывания текста по бумажке.&lt;/p&gt;&lt;p&gt;3. Весёлые игры, танцевальный флешмоб и загадки с ярким реквизитом под новогодние мелодии.&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки и прослушивание стихов или песенок.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из мешка и совместные фотографии всей семьёй.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Пушкино и в Новом Пушкино. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -773,18 +851,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_39_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_39_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_39_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_39_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_39_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_39_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_39_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_39_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_39_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_39_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_040</Id>
-    <DateBegin>2026-12-17T18:30:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T12:12:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Щёлково</Address>
     <Title>Дед Мороз и Снегурочка на дом — Щёлково</Title>
     <Description>&lt;p&gt;Новогодняя сказка у вас дома в Щёлково: приедем лично вдвоём без агентств и случайных замен. Мы пара в реальной жизни, поэтому на празднике царит тёплая семейная атмосфера, живой юмор и внимание к каждому малышу.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Что ждёт ребёнка за 20–30 минут:&lt;/p&gt;&lt;p&gt;1. Сначала заходит Снегурочка (с опытом работы вожатой в детском лагере) — бережно знакомится с малышом, чтобы он не стеснялся.&lt;/p&gt;&lt;p&gt;2. Торжественный выход высокого, статного Деда Мороза с добрым бархатным голосом.&lt;/p&gt;&lt;p&gt;3. Подвижные игры, загадки и новогодний флешмоб по возрасту детей (реквизит и колонку с музыкой привозим с собой).&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки, стихи или песенки по желанию.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из волшебного мешка и семейная фотосессия.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Щёлково и ближайшим микрорайонам. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -793,18 +873,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_40_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_40_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_40_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_40_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_40_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_40_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_40_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_40_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_40_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_40_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_041</Id>
-    <DateBegin>2026-12-17T18:55:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T12:37:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Домодедово</Address>
     <Title>Дед Мороз и Снегурочка на дом — Домодедово</Title>
     <Description>&lt;p&gt;Приедем в Домодедово поздравить вашего ребёнка с Новым годом — без агентств и посредников. Мы реальная пара и работаем лично: на праздник придут именно те Дед Мороз и Снегурочка, которых вы видите на фото.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Как проходит визит (программа 20–30 минут):&lt;/p&gt;&lt;p&gt;• Мягкое знакомство: первой появляется Снегурочка, располагает ребёнка к игре и снимает смущение.&lt;/p&gt;&lt;p&gt;• Сказочный выход Деда Мороза — в чистом расшитом костюме, с густой бородой и поставленным голосом.&lt;/p&gt;&lt;p&gt;• Интерактив с реквизитом (снежки, эстафеты, загадки) под праздничную музыку с нашей портативной колонки.&lt;/p&gt;&lt;p&gt;• Традиционный хоровод у ёлки и время для любимого стихотворения.&lt;/p&gt;&lt;p&gt;• Вручение приготовленного вами подарка из мешка и красивые фото на память.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем в Южном Домодедово и по всему городу. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -813,18 +895,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_41_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_41_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_41_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_41_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_41_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_41_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_41_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_41_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_41_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_41_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_042</Id>
-    <DateBegin>2026-12-17T19:20:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T13:02:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Раменское</Address>
     <Title>Дед Мороз и Снегурочка на дом — Раменское</Title>
     <Description>&lt;p&gt;Домашнее поздравление от Деда Мороза и Снегурочки в Раменском — приедем лично, без перекупов. Мы пара в жизни, поэтому работаем слаженно, трезво и с душой, а на пороге появятся именно артисты с фотографий.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Сценарий домашнего праздника (20–30 минут):&lt;/p&gt;&lt;p&gt;1. Появление Снегурочки: за плечами опыт работы вожатой, поэтому она быстро находит общий язык и с тихоней, и с непоседой.&lt;/p&gt;&lt;p&gt;2. Выход Деда Мороза — без спешки и зачитывания текста по бумажке.&lt;/p&gt;&lt;p&gt;3. Весёлые игры, танцевальный флешмоб и загадки с ярким реквизитом под новогодние мелодии.&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки и прослушивание стихов или песенок.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из мешка и совместные фотографии всей семьёй.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Раменскому и соседним посёлкам. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -833,18 +917,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_42_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_42_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_42_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_42_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_42_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_42_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_42_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_42_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_42_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_42_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_043</Id>
-    <DateBegin>2026-12-17T19:45:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T13:27:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Жуковский</Address>
     <Title>Дед Мороз и Снегурочка на дом — Жуковский</Title>
     <Description>&lt;p&gt;Закажите выезд Деда Мороза и Снегурочки на дом в Жуковском напрямую у артистов. Мы настоящая пара без посредников: привозим чистые костюмы, реквизит для игр и искренний праздник для детей.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Что ждёт ребёнка за 20–30 минут:&lt;/p&gt;&lt;p&gt;1. Сначала заходит Снегурочка (с опытом работы вожатой в детском лагере) — бережно знакомится с малышом, чтобы он не стеснялся.&lt;/p&gt;&lt;p&gt;2. Торжественный выход высокого, статного Деда Мороза с добрым бархатным голосом.&lt;/p&gt;&lt;p&gt;3. Подвижные игры, загадки и новогодний флешмоб по возрасту детей (реквизит и колонку с музыкой привозим с собой).&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки, стихи или песенки по желанию.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из волшебного мешка и семейная фотосессия.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Жуковскому. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -853,18 +939,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_43_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_43_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_43_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_43_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_43_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_43_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_43_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_43_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_43_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_43_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_044</Id>
-    <DateBegin>2026-12-17T20:10:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T13:52:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Лобня</Address>
     <Title>Дед Мороз и Снегурочка на дом — Лобня</Title>
     <Description>&lt;p&gt;Праздничный визит Деда Мороза и Снегурочки в Лобне — работаем напрямую, приедем 100% мы с фото. Без заученных шаблонов: сначала мягко знакомимся с ребёнком, затем проводим игры, хоровод и вручаем подарок.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Как проходит визит (программа 20–30 минут):&lt;/p&gt;&lt;p&gt;• Мягкое знакомство: первой появляется Снегурочка, располагает ребёнка к игре и снимает смущение.&lt;/p&gt;&lt;p&gt;• Сказочный выход Деда Мороза — в чистом расшитом костюме, с густой бородой и поставленным голосом.&lt;/p&gt;&lt;p&gt;• Интерактив с реквизитом (снежки, эстафеты, загадки) под праздничную музыку с нашей портативной колонки.&lt;/p&gt;&lt;p&gt;• Традиционный хоровод у ёлки и время для любимого стихотворения.&lt;/p&gt;&lt;p&gt;• Вручение приготовленного вами подарка из мешка и красивые фото на память.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем в Катюшках и по всей Лобне. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -873,18 +961,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_44_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_44_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_44_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_44_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_44_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_44_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_44_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_44_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_44_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_44_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_045</Id>
-    <DateBegin>2026-12-17T20:35:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T14:17:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Ивантеевка</Address>
     <Title>Дед Мороз и Снегурочка на дом — Ивантеевка</Title>
     <Description>&lt;p&gt;Новогодняя сказка у вас дома в Ивантеевке: приедем лично вдвоём без агентств и случайных замен. Мы пара в реальной жизни, поэтому на празднике царит тёплая семейная атмосфера, живой юмор и внимание к каждому малышу.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Сценарий домашнего праздника (20–30 минут):&lt;/p&gt;&lt;p&gt;1. Появление Снегурочки: за плечами опыт работы вожатой, поэтому она быстро находит общий язык и с тихоней, и с непоседой.&lt;/p&gt;&lt;p&gt;2. Выход Деда Мороза — без спешки и зачитывания текста по бумажке.&lt;/p&gt;&lt;p&gt;3. Весёлые игры, танцевальный флешмоб и загадки с ярким реквизитом под новогодние мелодии.&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки и прослушивание стихов или песенок.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из мешка и совместные фотографии всей семьёй.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всей Ивантеевке. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -893,18 +983,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_45_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_45_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_45_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_45_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_45_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_45_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_45_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_45_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_45_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_45_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_046</Id>
-    <DateBegin>2026-12-17T21:00:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T14:42:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Фрязино</Address>
     <Title>Дед Мороз и Снегурочка на дом — Фрязино</Title>
     <Description>&lt;p&gt;Приедем во Фрязино поздравить вашего ребёнка с Новым годом — без агентств и посредников. Мы реальная пара и работаем лично: на праздник придут именно те Дед Мороз и Снегурочка, которых вы видите на фото.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Что ждёт ребёнка за 20–30 минут:&lt;/p&gt;&lt;p&gt;1. Сначала заходит Снегурочка (с опытом работы вожатой в детском лагере) — бережно знакомится с малышом, чтобы он не стеснялся.&lt;/p&gt;&lt;p&gt;2. Торжественный выход высокого, статного Деда Мороза с добрым бархатным голосом.&lt;/p&gt;&lt;p&gt;3. Подвижные игры, загадки и новогодний флешмоб по возрасту детей (реквизит и колонку с музыкой привозим с собой).&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки, стихи или песенки по желанию.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из волшебного мешка и семейная фотосессия.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Фрязино. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -913,18 +1005,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_46_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_46_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_46_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_46_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_46_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_46_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_46_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_46_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_46_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_46_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_047</Id>
-    <DateBegin>2026-12-17T21:25:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T15:07:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Троицк</Address>
     <Title>Дед Мороз и Снегурочка на дом — Троицк</Title>
     <Description>&lt;p&gt;Домашнее поздравление от Деда Мороза и Снегурочки в Троицке — приедем лично, без перекупов. Мы пара в жизни, поэтому работаем слаженно, трезво и с душой, а на пороге появятся именно артисты с фотографий.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Как проходит визит (программа 20–30 минут):&lt;/p&gt;&lt;p&gt;• Мягкое знакомство: первой появляется Снегурочка, располагает ребёнка к игре и снимает смущение.&lt;/p&gt;&lt;p&gt;• Сказочный выход Деда Мороза — в чистом расшитом костюме, с густой бородой и поставленным голосом.&lt;/p&gt;&lt;p&gt;• Интерактив с реквизитом (снежки, эстафеты, загадки) под праздничную музыку с нашей портативной колонки.&lt;/p&gt;&lt;p&gt;• Традиционный хоровод у ёлки и время для любимого стихотворения.&lt;/p&gt;&lt;p&gt;• Вручение приготовленного вами подарка из мешка и красивые фото на память.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всему Троицку и в поселках по Калужскому шоссе. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -933,18 +1027,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_47_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_47_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_47_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_47_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_47_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_47_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_47_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_47_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_47_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_47_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_048</Id>
-    <DateBegin>2026-12-17T21:50:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T15:32:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Московский</Address>
     <Title>Дед Мороз и Снегурочка на дом — Московский</Title>
     <Description>&lt;p&gt;Закажите выезд Деда Мороза и Снегурочки на дом в Московском напрямую у артистов. Мы настоящая пара без посредников: привозим чистые костюмы, реквизит для игр и искренний праздник для детей.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Сценарий домашнего праздника (20–30 минут):&lt;/p&gt;&lt;p&gt;1. Появление Снегурочки: за плечами опыт работы вожатой, поэтому она быстро находит общий язык и с тихоней, и с непоседой.&lt;/p&gt;&lt;p&gt;2. Выход Деда Мороза — без спешки и зачитывания текста по бумажке.&lt;/p&gt;&lt;p&gt;3. Весёлые игры, танцевальный флешмоб и загадки с ярким реквизитом под новогодние мелодии.&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки и прослушивание стихов или песенок.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из мешка и совместные фотографии всей семьёй.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем в Первом Московском, Граде Московском и соседних ЖК. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -953,18 +1049,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_48_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_48_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_48_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_48_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_48_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_48_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_48_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_48_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_48_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_48_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_049</Id>
-    <DateBegin>2026-12-17T22:15:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T15:57:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Коммунарка</Address>
     <Title>Дед Мороз и Снегурочка на дом — Коммунарка</Title>
     <Description>&lt;p&gt;Праздничный визит Деда Мороза и Снегурочки в Коммунарке — работаем напрямую, приедем 100% мы с фото. Без заученных шаблонов: сначала мягко знакомимся с ребёнком, затем проводим игры, хоровод и вручаем подарок.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Что ждёт ребёнка за 20–30 минут:&lt;/p&gt;&lt;p&gt;1. Сначала заходит Снегурочка (с опытом работы вожатой в детском лагере) — бережно знакомится с малышом, чтобы он не стеснялся.&lt;/p&gt;&lt;p&gt;2. Торжественный выход высокого, статного Деда Мороза с добрым бархатным голосом.&lt;/p&gt;&lt;p&gt;3. Подвижные игры, загадки и новогодний флешмоб по возрасту детей (реквизит и колонку с музыкой привозим с собой).&lt;/p&gt;&lt;p&gt;4. Хоровод вокруг ёлочки, стихи или песенки по желанию.&lt;/p&gt;&lt;p&gt;5. Вручение вашего подарка из волшебного мешка и семейная фотосессия.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем в Скандинавии, Испанских кварталах и по всей Коммунарке. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -973,18 +1071,20 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_49_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_49_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_49_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_49_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_49_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_49_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_49_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_49_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_49_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_49_photo_5.jpg"/>
     </Images>
   </Ad>
   <Ad>
     <Id>ded_moroz_2026_050</Id>
-    <DateBegin>2026-12-17T22:40:49+03:00</DateBegin>
+    <DateBegin>2026-12-18T16:22:35+03:00</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Праздники, мероприятия</ServiceType>
+    <Specialty>Аниматор</Specialty>
+    <ServiceSubtype>Ведущие, аниматоры и артисты</ServiceSubtype>
     <Address>Россия, Московская область, Истра</Address>
     <Title>Дед Мороз и Снегурочка на дом — Истра</Title>
     <Description>&lt;p&gt;Новогодняя сказка у вас дома в Истре: приедем лично вдвоём без агентств и случайных замен. Мы пара в реальной жизни, поэтому на празднике царит тёплая семейная атмосфера, живой юмор и внимание к каждому малышу.&lt;/p&gt;&lt;p&gt;Почему родители доверяют нам праздник:&lt;/p&gt;&lt;p&gt;— Приезжаем строго вовремя, без вредных привычек, в чистых и фактурных костюмах.&lt;/p&gt;&lt;p&gt;— Снегурочка мягко вовлекает даже самых скромных малышей, а Дед Мороз держит сказочный образ от звонка в дверь до прощания.&lt;/p&gt;&lt;p&gt;— Всё привозим с собой: музыкальную колонку и реквизит.&lt;/p&gt;&lt;p&gt;Как проходит визит (программа 20–30 минут):&lt;/p&gt;&lt;p&gt;• Мягкое знакомство: первой появляется Снегурочка, располагает ребёнка к игре и снимает смущение.&lt;/p&gt;&lt;p&gt;• Сказочный выход Деда Мороза — в чистом расшитом костюме, с густой бородой и поставленным голосом.&lt;/p&gt;&lt;p&gt;• Интерактив с реквизитом (снежки, эстафеты, загадки) под праздничную музыку с нашей портативной колонки.&lt;/p&gt;&lt;p&gt;• Традиционный хоровод у ёлки и время для любимого стихотворения.&lt;/p&gt;&lt;p&gt;• Вручение приготовленного вами подарка из мешка и красивые фото на память.&lt;/p&gt;&lt;p&gt;Стоимость поздравления (за всю семью, при объединении с соседями цена не меняется):&lt;/p&gt;&lt;p&gt;— До 25 декабря: 6 000 руб.&lt;/p&gt;&lt;p&gt;— С 26 по 30 декабря: 8 000–10 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря до 18:00: 11 000–13 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря с 18:00 до 22:00: 15 000 руб.&lt;/p&gt;&lt;p&gt;— 31 декабря после 22:00: 18 000–20 000 руб.&lt;/p&gt;&lt;p&gt;(Итоговая сумма зависит от выбранной длительности 20 или 30 минут и точного адреса.)&lt;/p&gt;&lt;p&gt;Выезжаем по всей Истре и в коттеджных посёлках Новой Риги. Напишите в чат Авито или позвоните — уточним возраст и интересы ребёнка, подберём удобное окно и закрепим время за вами.&lt;/p&gt;</Description>
@@ -993,11 +1093,11 @@
     <ManagerName>Дед Мороз и Снегурочка</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Images>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_50_photo_1.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_50_photo_2.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_50_photo_3.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_50_photo_4.jpg"/>
-      <Image url="https://kirichalex121-glitch.github.io/avito-feed/images/ad_50_photo_5.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_50_photo_1.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_50_photo_2.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_50_photo_3.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_50_photo_4.jpg"/>
+      <Image url="https://kirichalex121-glitch.github.io/avito-feed/ad_50_photo_5.jpg"/>
     </Images>
   </Ad>
 </Ads>
